@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honorarios | LEXGM CRM</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-50 font-inter">
+    <div class="flex h-screen overflow-hidden">
+        <div id="sidebar-container"></div>
+        <main class="flex-1 flex flex-col overflow-hidden">
+            <div id="header-container"></div>
+            <div class="flex-1 overflow-y-auto p-8">
+                <div class="max-w-7xl mx-auto">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                        <div class="bg-emerald-50 p-6 rounded-xl border border-emerald-100">
+                            <h3 class="text-[10px] font-bold text-emerald-600 uppercase tracking-widest mb-2">Recaudado (Mes)</h3>
+                            <p class="text-2xl font-black text-emerald-900">$1.250.000</p>
+                        </div>
+                        <div class="bg-amber-50 p-6 rounded-xl border border-amber-100">
+                            <h3 class="text-[10px] font-bold text-amber-600 uppercase tracking-widest mb-2">Pendiente</h3>
+                            <p class="text-2xl font-black text-amber-900">$480.000</p>
+                        </div>
+                        <div class="bg-slate-900 p-6 rounded-xl text-white">
+                            <h3 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-2">Honorarios Pactados</h3>
+                            <p class="text-2xl font-black text-amber-500">$2.800.000</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200">
+                        <div class="p-6 border-b border-slate-100 flex justify-between items-center">
+                            <h3 class="font-bold text-slate-800">Recibos Recientes</h3>
+                            <button class="text-xs font-bold text-amber-600">Exportar Excel</button>
+                        </div>
+                        <table class="w-full text-left">
+                            <tbody class="divide-y divide-slate-100">
+                                <tr class="hover:bg-slate-50">
+                                    <td class="px-6 py-4">
+                                        <p class="text-sm font-bold text-slate-800">Honorarios Etapa 1 - Sucesión Darín</p>
+                                        <p class="text-xs text-slate-400">25 Oct 2023</p>
+                                    </td>
+                                    <td class="px-6 py-4 font-bold text-emerald-600">$150.000</td>
+                                    <td class="px-6 py-4">
+                                        <span class="px-2 py-1 bg-emerald-100 text-emerald-700 rounded text-[10px] font-bold uppercase">Pagado</span>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

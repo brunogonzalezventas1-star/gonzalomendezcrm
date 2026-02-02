@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda | LEXGM CRM</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-50 font-inter">
+    <div class="flex h-screen overflow-hidden">
+        <div id="sidebar-container"></div>
+        <main class="flex-1 flex flex-col overflow-hidden">
+            <div id="header-container"></div>
+            <div class="flex-1 overflow-y-auto p-8">
+                <div class="max-w-7xl mx-auto">
+                    <div class="grid grid-cols-1 xl:grid-cols-4 gap-6">
+                        <div class="xl:col-span-3 bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                            <div class="flex justify-between items-center mb-8">
+                                <h3 class="text-xl font-bold text-slate-800">Octubre 2023</h3>
+                                <div class="flex gap-2">
+                                    <button class="p-2 border border-slate-200 rounded-lg hover:bg-slate-50"><i data-lucide="chevron-left" size="18"></i></button>
+                                    <button class="p-2 border border-slate-200 rounded-lg hover:bg-slate-50"><i data-lucide="chevron-right" size="18"></i></button>
+                                </div>
+                            </div>
+                            <!-- Simple Grid Calendar Mockup -->
+                            <div class="grid grid-cols-7 gap-px bg-slate-100 border border-slate-100">
+                                <!-- Days header -->
+                                <div class="bg-white p-2 text-center text-[10px] font-bold text-slate-400 uppercase">Lun</div>
+                                <div class="bg-white p-2 text-center text-[10px] font-bold text-slate-400 uppercase">Mar</div>
+                                <div class="bg-white p-2 text-center text-[10px] font-bold text-slate-400 uppercase">Mié</div>
+                                <div class="bg-white p-2 text-center text-[10px] font-bold text-slate-400 uppercase">Jue</div>
+                                <div class="bg-white p-2 text-center text-[10px] font-bold text-slate-400 uppercase">Vie</div>
+                                <div class="bg-white p-2 text-center text-[10px] font-bold text-slate-400 uppercase">Sáb</div>
+                                <div class="bg-white p-2 text-center text-[10px] font-bold text-slate-400 uppercase">Dom</div>
+                                
+                                <!-- Placeholder for cells -->
+                                <script>
+                                    for(let i=1; i<=31; i++) {
+                                        let hasEvent = i === 25 || i === 28;
+                                        document.write(`
+                                            <div class="bg-white min-h-[100px] p-2">
+                                                <span class="text-sm font-bold ${i===26 ? 'bg-amber-500 w-6 h-6 flex items-center justify-center rounded-full':''}">${i}</span>
+                                                ${hasEvent ? '<div class="mt-2 p-1 bg-amber-100 text-[9px] font-bold text-amber-800 rounded truncate">Audiencia 09:00</div>' : ''}
+                                            </div>
+                                        `);
+                                    }
+                                </script>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+
+@layer base {
+    .font-inter { font-family: 'Inter', sans-serif; }
+    .font-serif { font-family: 'Playfair Display', serif; }
+}
+
+.stat-card {
+    @apply bg-white p-6 rounded-xl shadow-sm border border-slate-200 transition-all hover:shadow-md;
+}
+
+.stat-label {
+    @apply text-slate-500 text-sm font-medium;
+}
+
+.stat-value {
+    @apply text-2xl font-bold text-slate-800 mt-1;
+}
+
+.trend-up {
+    @apply flex items-center text-xs font-medium text-emerald-600 bg-emerald-50 px-2 py-1 rounded-full;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    @apply bg-slate-200 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+    @apply bg-slate-300;
+}
+
+/* Sidebar active states */
+.nav-link.active {
+    @apply bg-amber-500 text-slate-900 font-bold;
+}

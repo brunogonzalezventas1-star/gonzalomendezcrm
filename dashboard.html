@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | LEXGM CRM</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-50 font-inter">
+    <div class="flex h-screen overflow-hidden">
+        <!-- Sidebar Placeholder -->
+        <div id="sidebar-container"></div>
+
+        <!-- Main Content -->
+        <main class="flex-1 flex flex-col overflow-hidden">
+            <!-- Header Placeholder -->
+            <div id="header-container"></div>
+
+            <!-- Scrollable Content -->
+            <div class="flex-1 overflow-y-auto p-8">
+                <div class="max-w-7xl mx-auto">
+                    <div class="mb-8">
+                        <h2 class="text-2xl font-bold text-slate-800">Panel de Control</h2>
+                        <p class="text-slate-500 text-sm">Resumen general de la actividad de hoy, 26 de Octubre.</p>
+                    </div>
+
+                    <!-- Stats Grid -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                        <div class="stat-card">
+                            <div class="flex justify-between items-start mb-4">
+                                <div class="p-2 bg-blue-50 text-blue-600 rounded-lg"><i data-lucide="users"></i></div>
+                                <span class="trend-up">+12%</span>
+                            </div>
+                            <h3 class="stat-label">Clientes Totales</h3>
+                            <p class="stat-value">158</p>
+                        </div>
+                        <div class="stat-card">
+                            <div class="flex justify-between items-start mb-4">
+                                <div class="p-2 bg-amber-50 text-amber-600 rounded-lg"><i data-lucide="briefcase"></i></div>
+                                <span class="trend-up">+5%</span>
+                            </div>
+                            <h3 class="stat-label">Causas Activas</h3>
+                            <p class="stat-value">42</p>
+                        </div>
+                        <div class="stat-card">
+                            <div class="flex justify-between items-start mb-4">
+                                <div class="p-2 bg-slate-100 text-slate-600 rounded-lg"><i data-lucide="clock"></i></div>
+                            </div>
+                            <h3 class="stat-label">Audiencias / Semana</h3>
+                            <p class="stat-value">7</p>
+                        </div>
+                        <div class="stat-card">
+                            <div class="flex justify-between items-start mb-4">
+                                <div class="p-2 bg-red-50 text-red-600 rounded-lg"><i data-lucide="alert-circle"></i></div>
+                            </div>
+                            <h3 class="stat-label">Vencimientos Hoy</h3>
+                            <p class="stat-value">3</p>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                        <!-- Chart Mockup -->
+                        <div class="lg:col-span-2 bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                            <h3 class="text-lg font-bold text-slate-800 mb-6">Actividad Mensual</h3>
+                            <div class="h-64 flex items-end justify-between gap-2 px-4">
+                                <div class="w-full bg-amber-100 rounded-t h-1/2"></div>
+                                <div class="w-full bg-amber-200 rounded-t h-2/3"></div>
+                                <div class="w-full bg-amber-300 rounded-t h-1/3"></div>
+                                <div class="w-full bg-amber-400 rounded-t h-3/4"></div>
+                                <div class="w-full bg-amber-500 rounded-t h-5/6"></div>
+                                <div class="w-full bg-slate-900 rounded-t h-full"></div>
+                            </div>
+                            <div class="flex justify-between mt-4 text-[10px] font-bold text-slate-400 uppercase tracking-widest">
+                                <span>Ene</span><span>Feb</span><span>Mar</span><span>Abr</span><span>May</span><span>Jun</span>
+                            </div>
+                        </div>
+
+                        <!-- Recent Activity -->
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                            <h3 class="text-lg font-bold text-slate-800 mb-6">Próximas Audiencias</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-center gap-4 p-3 hover:bg-slate-50 rounded-lg border border-transparent hover:border-slate-100 transition-all">
+                                    <div class="bg-amber-100 text-amber-700 p-2 rounded text-xs font-bold">09:00</div>
+                                    <div class="overflow-hidden">
+                                        <h4 class="text-sm font-semibold text-slate-800 truncate">García c/ Municipalidad</h4>
+                                        <p class="text-[10px] text-slate-400 uppercase">Civil • Juzgado 4</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-4 p-3 hover:bg-slate-50 rounded-lg border border-transparent hover:border-slate-100 transition-all">
+                                    <div class="bg-amber-100 text-amber-700 p-2 rounded text-xs font-bold">11:30</div>
+                                    <div class="overflow-hidden">
+                                        <h4 class="text-sm font-semibold text-slate-800 truncate">Sucesión Pérez</h4>
+                                        <p class="text-[10px] text-slate-400 uppercase">Civil • Juzgado 10</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="w-full mt-6 py-2 border border-slate-200 rounded-lg text-sm text-slate-600 hover:bg-slate-50">Ver Calendario</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
